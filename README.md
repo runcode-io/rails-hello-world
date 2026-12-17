@@ -1,24 +1,15 @@
-# README
+# Rails starter
 
-This README would normally document whatever steps are necessary to get the
-application up and running.
+[![Open in RunCode](https://runcode-app-public.s3.amazonaws.com/images/dark_btn.png)](https://runcode.io/ide/?repo=https://github.com/runcode-io/rails-hello-world)
 
-Things you may want to cover:
+A small Ruby on Rails app with SQLite. Open it in a RunCode workspace and it starts by itself; the terminal shows its address.
 
-* Ruby version
+Anywhere else:
 
-* System dependencies
+```bash
+bundle install
+bin/rails db:prepare
+bin/rails server
+```
 
-* Configuration
-
-* Database creation
-
-* Database initialization
-
-* How to run the test suite
-
-* Services (job queues, cache servers, search engines, etc.)
-
-* Deployment instructions
-
-* ...
+It is on port 3000. Start editing in `app/views/home/index.html.erb`.
